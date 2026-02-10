@@ -1,0 +1,72 @@
+{
+  "book_id": "renaissance-italian-stream-of-consciousness-generational-conflict",
+  "title": "The Unyielding Silence of Carrara",
+  "tagline": "A sculptor, haunted by his father's ghost, battles a mute block of marble and the lies of his age to carve a truth that could shatter his world.",
+  "target_words": 67841,
+  "actual_words": 67841,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Artistic Creation vs. Commercial Expectation",
+    "The Tyranny of Ancestral Voices",
+    "The Violence of Revelation",
+    "Silence as Both Prison and Catalyst"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Mute Stone of Carrara",
+      "words": 6167
+    },
+    {
+      "ch": 2,
+      "title": "The First, Violent Blow",
+      "words": 6167
+    },
+    {
+      "ch": 3,
+      "title": "A Battlefield in White Marble",
+      "words": 6167
+    },
+    {
+      "ch": 4,
+      "title": "The Heirloom's Dead Star",
+      "words": 6167
+    },
+    {
+      "ch": 5,
+      "title": "Cobblestones and Slammed Doors",
+      "words": 6167
+    },
+    {
+      "ch": 6,
+      "title": "The Sucking Vacuum of Silence",
+      "words": 6167
+    },
+    {
+      "ch": 7,
+      "title": "The Pitiless, Dissecting Light",
+      "words": 6167
+    },
+    {
+      "ch": 8,
+      "title": "The Gilded Prison of Memory",
+      "words": 6167
+    },
+    {
+      "ch": 9,
+      "title": "A Symphony of Shattering Glass",
+      "words": 6167
+    },
+    {
+      "ch": 10,
+      "title": "The Uncurated Percussion of Rain",
+      "words": 6167
+    },
+    {
+      "ch": 11,
+      "title": "The Vowel of a New Language",
+      "words": 6167
+    }
+  ]
+}
